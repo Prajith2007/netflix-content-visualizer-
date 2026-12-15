@@ -4,6 +4,9 @@ An end-to-end **Data Science & Interactive Visualization** project analyzing **5
 
 Built with **Python**, **Pandas**, **Plotly**, **Streamlit**, **Matplotlib**, and **Seaborn**.
 
+DONE BY 
+~ PRAJIT S T ( CIS941 )
+
 ---
 
 ## ✨ Key Features
@@ -100,5 +103,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-DONE BY 
-~ PRAJIT S T ( CIS941 )
+
